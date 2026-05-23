@@ -1,0 +1,33 @@
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "Statement1",
+            "Effect": "Allow",
+            "Action": [
+                "iam:CreateGroup",
+                "iam:AddUserToGroup",
+                "iam:RemoveUserFromGroup",
+                "iam:ListGroupPolicies",
+                "iam:ListAttachedGroupPolicies"
+            ],
+            "Resource": [
+                "*"
+            ]
+        },
+        {
+            "Sid": "Statement2",
+            "Effect": "Deny",
+            "Action": [
+                "iam:DeleteGroup",
+                "iam:AttachUserPolicy",
+                "iam:AttachRolePolicy",
+                "iam:AttachGroupPolicy",
+                "iam:PutUserPolicy"
+            ],
+            "Resource": [
+                "arn:aws:iam::aws:policy/AdministratorAccess"
+            ]
+        }
+    ]
+}
